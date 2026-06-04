@@ -7,7 +7,7 @@ namespace DogShelterAPI.Models
         public ShelterDbContext(DbContextOptions<ShelterDbContext> options) : base(options)
         {
         }
-
+        public DbSet<AdoptionRequest> AdoptionRequests { get; set; } = null!;
         public DbSet<Dog> Dogs { get; set; }
         public DbSet<Breed> Breeds { get; set; }
     }

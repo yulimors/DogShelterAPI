@@ -17,6 +17,6 @@ namespace DogShelterAPI.Models
 
         public int BreedId { get; set; }
 
-        public virtual Breed Breed { get; set; }
+        public virtual Breed? Breed { get; set; }
     }
 }
